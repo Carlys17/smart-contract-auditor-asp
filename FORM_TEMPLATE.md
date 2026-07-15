@@ -1,7 +1,7 @@
 # OKX.AI Genesis — Google Form Answer Template
 
 Copy-paste this into the submission form (https://forms.gle/mddEUagmDbyV37ws8).
-Replace <VERCEL_URL> with your deployed endpoint after `vercel --prod`.
+Replace https://smart-contract-auditor-asp.vercel.app with your deployed endpoint after `vercel --prod`.
 
 ---
 
@@ -20,7 +20,7 @@ and auditors who need a fast first-pass security check before mainnet.
 Software Utility  (+ eligible for Best Product / Creative Genius)
 
 ## How it works
-- Endpoint: https://<VERCEL_URL>/api/audit
+- Endpoint: https://https://smart-contract-auditor-asp.vercel.app/api/audit
 - POST { "address": "0x...", "chain": "ethereum" }
 - Returns JSON with full report + markdown
 - Free tier (returns result directly; x402 upgrade optional later)
