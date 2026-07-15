@@ -4,6 +4,8 @@
 
 Built for the **OKX.AI Genesis Hackathon** (X Layer Build X Series) by [@carlysipahutar1](https://x.com/carlysipahutar1).
 
+> 🟢 **LIVE ENDPOINT:** https://smart-contract-auditor-asp.vercel.app — verified auditing real mainnet contracts (USDC proxy: 14 findings, Critical, <1s).
+
 > Ported & extended from [mcp-contract-auditor](https://github.com/Carlys17/mcp-contract-auditor) — now exposed as a serverless HTTP endpoint (A2MCP-style, free tier: returns result directly, no x402 required).
 
 ---
