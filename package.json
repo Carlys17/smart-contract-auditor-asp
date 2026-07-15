@@ -1,0 +1,12 @@
+{
+  "name": "smart-contract-auditor-asp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Smart Contract Auditor ASP for OKX.AI Genesis Hackathon — free A2MCP-style endpoint (audit / scan / holders / chains).",
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "start": "node dev-server.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
