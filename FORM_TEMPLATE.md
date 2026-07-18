@@ -20,7 +20,7 @@ and auditors who need a fast first-pass security check before mainnet.
 Software Utility  (+ eligible for Best Product / Creative Genius)
 
 ## How it works
-- Endpoint: https://https://smart-contract-auditor-asp.vercel.app/api/audit
+- Endpoint: https://smart-contract-auditor-asp.vercel.app/api/audit
 - POST { "address": "0x...", "chain": "ethereum" }
 - Returns JSON with full report + markdown
 - Free tier (returns result directly; x402 upgrade optional later)
@@ -32,7 +32,7 @@ https://x.com/carlysipahutar1/status/<POST_ID>
 
 ## Author
 Carly (@carlysipahutar1) — Blockchain Security & MEV researcher
-Repo: https://github.com/Carlys17/mcp-contract-auditor
+Repo: https://github.com/Carlys17/smart-contract-auditor-asp
 
 ## Differentiator
 Security is underserved in the agent marketplace. Most ASPs are lifestyle/finance
